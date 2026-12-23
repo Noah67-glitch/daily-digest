@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:01:57+08:00",
+  "generated_at": "2026-12-23T13:09:55+08:00",
   "categories": [
     {
       "id": "ai",
@@ -120,14 +120,14 @@
       "points": 801
     },
     {
-      "id": "4c7a8d9656a0",
+      "id": "4252c593ffdd",
       "category": "indie",
-      "source": "机核",
-      "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
+      "source": "Alpha Beta Gamer",
+      "title": "Basalt: The Cursed Vein – Beta Demo",
       "title_original": null,
-      "summary": "游戏公司 GungHo Online Entertainment 今日宣布，《智龙迷城》系列最新作、Steam 平台桌面常驻型放置类防御游戏《TASK BAR & DRAGONS》已于2026年12月23日（周三）开启抢先体验。本作基本游玩免费，另有游戏内付费。",
-      "url": "https://www.gcores.com/articles/223884",
-      "published_at": "2026-12-23T03:25:36+00:00",
+      "summary": "Basalt: The Cursed Vein is a horror roguelite match 3 game that blends claustrophobic mining horror with an eerie mystery. In Basalt: The Cursed Vein you arrive at a dilapidated town and descend into a long abandoned mine, matching elements to clear your path and collecting abilities, items, and bombs that trigger powerful chain reactions.",
+      "url": "https://www.alphabetagamer.com/basalt-the-cursed-vein-beta-demo/",
+      "published_at": "2026-12-22T02:44:37+00:00",
       "points": 0
     },
     {
@@ -164,14 +164,14 @@
       "points": 378
     },
     {
-      "id": "847f565b6ae8",
+      "id": "4c7a8d9656a0",
       "category": "indie",
       "source": "机核",
-      "title": "《超时空战士2》独立版正式公布",
+      "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
       "title_original": null,
-      "summary": "《超时空战士2》独立版正式公布，将于2027年第一季度在 Steam 发售。本作是一款快节奏横版射击游戏，包含主线战役、联机对战、合作，以及社区长期积累的自定义地图都可以玩。",
-      "url": "https://www.gcores.com/articles/223867",
-      "published_at": "2026-12-23T00:40:00+00:00",
+      "summary": "游戏公司 GungHo Online Entertainment 今日宣布，《智龙迷城》系列最新作、Steam 平台桌面常驻型放置类防御游戏《TASK BAR & DRAGONS》已于2026年12月23日（周三）开启抢先体验。本作基本游玩免费，另有游戏内付费。",
+      "url": "https://www.gcores.com/articles/223884",
+      "published_at": "2026-12-23T03:25:36+00:00",
       "points": 0
     },
     {
@@ -208,14 +208,14 @@
       "points": 0
     },
     {
-      "id": "fdfe29b56e0e",
+      "id": "847f565b6ae8",
       "category": "indie",
-      "source": "GameFromScratch",
-      "title": "GameMaker裁员",
-      "title_original": "Layoffs At GameMaker",
-      "summary": "GameFromScratch.com。GameMaker裁员。GameMaker是一款广受欢迎的独立游戏引擎，自20世纪90年代末以来，它以各种形式存在！最近宣布的商业模式变更计划让GameMaker可供商业用途免费使用。",
-      "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
-      "published_at": "2026-12-19T15:42:04+00:00",
+      "source": "机核",
+      "title": "《超时空战士2》独立版正式公布",
+      "title_original": null,
+      "summary": "《超时空战士2》独立版正式公布，将于2027年第一季度在 Steam 发售。本作是一款快节奏横版射击游戏，包含主线战役、联机对战、合作，以及社区长期积累的自定义地图都可以玩。",
+      "url": "https://www.gcores.com/articles/223867",
+      "published_at": "2026-12-23T00:40:00+00:00",
       "points": 0
     },
     {
@@ -252,14 +252,14 @@
       "points": 0
     },
     {
-      "id": "b64d256cd960",
+      "id": "fdfe29b56e0e",
       "category": "indie",
-      "source": "Rock Paper Shotgun",
-      "title": "在任务出错后，你必须从充满魔法、令人兴奋的Roguelike游戏Dez Mil（10,000）中逃离一处火势越来越大的森林。",
-      "title_original": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
-      "summary": "我担心的是，我偶尔对某些游戏下定义的态度听起来带有贬损意味，因为我会把它们比作一些可能被普遍认为丑陋、笨拙或其他贬义的东西。问题是，我做不到这一点。",
-      "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-      "published_at": "2026-12-22T17:14:20+00:00",
+      "source": "GameFromScratch",
+      "title": "GameMaker裁员",
+      "title_original": "Layoffs At GameMaker",
+      "summary": "GameFromScratch.com。GameMaker裁员。GameMaker是一款广受欢迎的独立游戏引擎，自20世纪90年代末以来，它以各种形式存在！最近宣布的商业模式变更计划让GameMaker可供商业用途免费使用。",
+      "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
+      "published_at": "2026-12-19T15:42:04+00:00",
       "points": 0
     },
     {
@@ -296,14 +296,14 @@
       "points": 0
     },
     {
-      "id": "7278fd83fac2",
+      "id": "b64d256cd960",
       "category": "indie",
-      "source": "GamingOnLinux",
-      "title": "在战术Roguelite游戏《Dog in the Machine》中，逃离反乌托邦的机甲城市",
-      "title_original": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
-      "summary": "Studio Chahut最近对其游戏《Dog in the Machine》进行了升级，使其成为Steam Deck认证游戏，同时还提供了原生Linux和控制器支持。",
-      "url": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine/",
-      "published_at": "2026-12-22T10:11:06+00:00",
+      "source": "Rock Paper Shotgun",
+      "title": "在任务出错后，你必须从充满魔法、令人兴奋的Roguelike游戏Dez Mil（10,000）中逃离一处火势越来越大的森林。",
+      "title_original": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+      "summary": "我担心的是，我偶尔对某些游戏下定义的态度听起来带有贬损意味，因为我会把它们比作一些可能被普遍认为丑陋、笨拙或其他贬义的东西。问题是，我做不到这一点。",
+      "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+      "published_at": "2026-12-22T17:14:20+00:00",
       "points": 0
     },
     {
@@ -334,20 +334,20 @@
       "source": "Simon Willison",
       "title": "llm-anthropic 0.32",
       "title_original": null,
-      "summary": "版本：llm-anthropic 0.32。添加了模型claude-opus-5.6和claude-sonnet-5.6 #110。",
+      "summary": "Release: llm-anthropic 0.32. Added models claude-opus-5.6 and claude-sonnet-5.6 #110.",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "published_at": "2026-12-22T23:53:09+00:00",
       "points": 0
     },
     {
-      "id": "99f647cc3696",
+      "id": "7278fd83fac2",
       "category": "indie",
-      "source": "游研社",
-      "title": "98%好评的“知识类银河城”，专治玩家思维惯性",
-      "title_original": null,
-      "summary": "近年来，随着《动物井》《Öoo》等游戏的出现，知识类银河城（Metroidbrainia）成为一种新兴的独立游戏类型，并得到核心玩家群体的关注和好评。相较于类银（Mentroidvania），这种游戏明显更强调“brain”，游戏的关键则从学习某一种能力转向掌握某一种知识。",
-      "url": "https://www.yystv.cn/p/14791",
-      "published_at": "2026-12-20T10:10:00+00:00",
+      "source": "GamingOnLinux",
+      "title": "在战术Roguelite游戏《Dog in the Machine》中，逃离反乌托邦的机甲城市",
+      "title_original": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
+      "summary": "Studio Chahut最近对其游戏《Dog in the Machine》进行了升级，使其成为Steam Deck认证游戏，同时还提供了原生Linux和控制器支持。",
+      "url": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine/",
+      "published_at": "2026-12-22T10:11:06+00:00",
       "points": 0
     },
     {
@@ -431,8 +431,8 @@
     },
     {
       "name": "Alpha Beta Gamer",
-      "ok": false,
-      "error": "超时"
+      "ok": true,
+      "error": ""
     },
     {
       "name": "Rock Paper Shotgun",
