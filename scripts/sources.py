@@ -15,7 +15,9 @@ CATEGORIES = [
             "GitHub", "GitHub Actions", "Docker", "Kubernetes", "Linux", "DevOps", "AWS",
             "Python", "Kotlin", "Android", "SQL", "SQLite", "Postgres", "open source",
             "vulnerability", "malware", "ransomware", "breach", "breaches", "hacker", "hackers",
-            "zero-day", "exploit",
+            "zero-day", "exploit", "model", "models", "open-source", "software", "programming", "developer",
+            "developers", "code", "coding", "compiler", "database", "browser", "kernel", "API", "server",
+            "JavaScript", "TypeScript", "Rust", "Java", "C++", "Windows", "Google", "Microsoft",
             "大模型", "智能体", "开源", "编程", "开发者", "漏洞", "数据库",
         ],
     },
@@ -70,7 +72,7 @@ CATEGORIES = [
 # strict  内容比较杂的源设成 True，必须命中该分类的关键词才收
 SOURCES = [
     # ---- AI 与开发
-    {"name": "Hacker News", "category": "ai", "lang": "en", "weight": 1.2, "limit": 4,
+    {"name": "Hacker News", "category": "ai", "lang": "en", "weight": 1.2, "limit": 4, "strict": True,
      "urls": ["https://hnrss.org/frontpage?points=100&count=30", "https://news.ycombinator.com/rss"]},
     {"name": "Simon Willison", "category": "ai", "lang": "en", "limit": 2,
      "urls": ["https://simonwillison.net/atom/everything/"]},
@@ -142,7 +144,7 @@ SOURCES = [
 # 标题里出现这些词会大幅扣分（促销、软文、解谜答案）
 BORING_WORDS = [
     "deals", "discount", "coupon", "on sale", "sponsored", "promo code", "gift guide",
-    "Wordle", "hints and answers", "holidays from",
+    "Best Buy", "Black Friday", "Prime Day", "cheapest", "Wordle", "hints and answers", "holidays from",
     "公测", "预约开启", "优惠", "到手价", "促销", "领券", "圆满收官",
 ]
 

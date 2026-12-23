@@ -8,7 +8,7 @@
 
 1. 把 zip 解压到 `C:\Dev\daily-digest`。打开这个文件夹，应该直接看到 `index.html` 和 `.github`。
 2. 打开 GitHub Desktop，选 **File → Add local repository**，选中这个文件夹。
-3. 它会说这里还不是仓库，点蓝色的 **create a repository**，再点 **Create repository**。不要勾选 “Initialize this repository with a README”，不然会盖掉这份说明。
+3. 它会说这里还不是仓库，点蓝色的 **create a repository**。在弹出的窗口里把 **Local path** 改成 `C:\Dev`，让最下面一行显示 `C:\Dev\daily-digest`，再点 **Create repository**。不要勾选 “Initialize this repository with a README”，不然会盖掉这份说明。
 4. 点 **Publish repository**，**取消勾选 “Keep this code private”**，然后发布。免费账号的 GitHub Pages 只支持公开仓库。
 
 > 不要用网页拖拽上传。GitHub 网页会悄悄漏掉 `.github` 这种以点开头的文件夹，自动更新就不会运行。

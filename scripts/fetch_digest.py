@@ -110,9 +110,12 @@ NOISE = [re.compile(pattern, re.I | re.S) for pattern in (
     r"Matrix\s*首页推荐.*?(?:略作修改。|个人观点.{0,8}$)",
     r"#欢迎关注爱范儿.*$",
     r"点击查看原文\s*>?|查看全文\s*$",
-    r"本文由\s*AI\s*協助生成。",
+    r"(?:^|(?<=\s))>\s",
     r"(?<=[.!?。！？])\s*\[?(?:…|\.{3})\]?\s*$",
 )]
+
+# 整行都没用的内容：广告、作者栏、网站名
+USELESS_LINE = re.compile(r"-{3,}.*|作者[／/｜|].*|文[／/｜|].*|本文(?:轉載自|转载自|由).*|GameFromScratch\.com", re.I)
 
 CJK = "\u2e80-\u9fff\uff00-\uffef"
 ABBREVIATIONS = {"mr", "mrs", "ms", "dr", "st", "vs", "e.g", "i.e", "u.s", "u.k", "no", "inc", "ltd", "jr", "prof"}
@@ -125,7 +128,7 @@ def html_to_text(raw: str) -> str:
     text = html.unescape(re.sub(r"<[^>]+>", "", raw))
     text = re.sub(r"[\u200b-\u200f\ufeff]", "", text)
     lines = [re.sub(r"\s+", " ", line).strip() for line in text.splitlines()]
-    lines = [line for line in lines if line]
+    lines = [line for line in lines if line and not USELESS_LINE.fullmatch(line)]
     # 列表、小标语常常没有句号，补一个，免得和下一行粘在一起
     for i, line in enumerate(lines[:-1]):
         if re.search(r"[\u4e00-\u9fffA-Za-z0-9]$", line):
@@ -140,6 +143,15 @@ def html_to_text(raw: str) -> str:
 
 def clean_title(raw: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"</?[A-Za-z][^>]*>", "", raw))).strip()
+
+
+def drop_repeated_title(text: str, title: str) -> str:
+    """有些源会在正文开头再写一遍标题，去掉它。"""
+    if len(title) < 15 or not text.lower().startswith(title.lower()):
+        return text
+    rest = text[len(title):]
+    match = re.match(r"[\s.。:：\-–—]*(?=[A-Z\"“‘《「\u4e00-\u9fff]|$)", rest)
+    return rest[match.end():] if match else text
 
 
 def split_sentences(text: str, chinese: bool) -> list[str]:
@@ -191,7 +203,7 @@ def word_pattern(words: list[str], flags: int = re.I) -> re.Pattern:
 
 for _category in CATEGORIES:
     _category["pattern"] = word_pattern(_category["keywords"])
-BORING = word_pattern(BORING_WORDS)
+BORING = re.compile(word_pattern(BORING_WORDS).pattern + r"|\bsave (?:up to )?\$\d|\$\d+ off\b|\d% off\b", re.I)
 PROTECTED = word_pattern(PROTECTED_TERMS, 0)
 
 STOP_WORDS = set(
@@ -244,8 +256,9 @@ def build_item(entry: dict, source: dict, category: dict, now: datetime) -> dict
         return None
 
     chinese = source["lang"].startswith("zh")
-    brief = html_to_text(entry.get("summary", ""))
+    brief = drop_repeated_title(html_to_text(entry.get("summary", "")), title)
     full = html_to_text(entry["content"][0].get("value", "")) if entry.get("content") else ""
+    full = drop_repeated_title(full, title)
     cut_off = re.search(r"(?:…|\.\.\.)\W*$", brief)
     summary = shorten(full if (cut_off or len(brief) < 80) and len(full) > len(brief) else brief, chinese)
 
@@ -400,12 +413,15 @@ def translate_item(item: dict, translator: Translator, cache: dict[str, dict]) -
         item["summary"] = item["summary"] or fallback_summary(item)
         return
 
+    title, summary = item["title"], item["summary"]
+    # 原文或保护名单变了，text_id 就会变，这时才重新翻译
+    source_text = title + summary + "|".join(PROTECTED.findall(title + summary))
+    item["text_id"] = hashlib.sha1(source_text.encode()).hexdigest()[:8]
     old = cache.get(item["id"])
-    if old and old.get("title_original") == item["title"]:  # 上次翻过，直接用
-        item["title_original"], item["title"], item["summary"] = item["title"], old["title"], old["summary"]
+    if old and old["title_original"] == title and (not summary or old.get("text_id") == item["text_id"]):
+        item.update(title_original=title, title=old["title"], summary=old["summary"], text_id=old.get("text_id"))
         return
 
-    title, summary = item["title"], item["summary"]
     both = translator.translate(f"{title}\n{summary}", item["lang"]) if summary else None
     lines = [line.strip() for line in both.split("\n") if line.strip()] if both else []
     if len(lines) != 2:  # 标题和摘要没分开，就各翻各的
@@ -487,7 +503,7 @@ def main() -> None:
     fresh = [item for item in everything if not item.get("done")]
     cache = {old["id"]: old for old in previous.get("items", []) if old.get("title_original")}
     with ThreadPoolExecutor(max_workers=8) as pool:
-        list(pool.map(add_missing_summary, [item for item in fresh if item["id"] not in cache]))
+        list(pool.map(add_missing_summary, fresh))
     translator = Translator()
     for item in fresh:
         translate_item(item, translator, cache)
@@ -504,6 +520,7 @@ def main() -> None:
         "url": item["url"],
         "published_at": item["published"].isoformat(timespec="seconds"),
         "points": item.get("points", 0),
+        "text_id": item.get("text_id"),
     } for item in ordered]
 
     local_now = now.astimezone(LOCAL_TZ)
