@@ -1,0 +1,12 @@
+{
+  "date": null,
+  "generated_at": null,
+  "categories": [
+    { "id": "ai", "name": "AI 与开发" },
+    { "id": "indie", "name": "独立游戏 & Godot" },
+    { "id": "hardware", "name": "硬件数码" },
+    { "id": "fun", "name": "有趣冷知识" }
+  ],
+  "items": [],
+  "sources": []
+}

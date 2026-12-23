@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日情报站</title>
+  <meta name="description" content="每天早上自动更新的 AI、独立游戏、硬件和冷知识摘要">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#191d2b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+
+  <!-- 图标：其他地方用 <use href="#icon-..."> 引用 -->
+  <svg hidden>
+    <symbol id="icon-save" viewBox="0 0 16 16"><path d="M4 2h8v12l-4-3-4 3z" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-read" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-open" viewBox="0 0 16 16"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7.5 8.5" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="header" id="header">
+    <div>
+      <h1 class="site-name">每日情报站</h1>
+      <div class="pixel-date" id="pixel-date" aria-hidden="true"></div>
+      <p class="updated" id="updated">正在读取今天的情报…</p>
+    </div>
+    <div class="progress" id="progress" hidden>
+      <div class="progress-row">
+        <p id="progress-text" aria-live="polite"></p>
+        <button class="switch" id="hide-read" type="button" aria-pressed="false">隐藏已读</button>
+      </div>
+      <!-- 每个方块代表今天的一条新闻，看过就熄灭 -->
+      <div class="pixels" id="pixels" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="新闻分类"></nav>
+
+  <main class="list" id="list" tabindex="-1"></main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <noscript><p class="notice">这个页面需要开启 JavaScript 才能显示新闻。</p></noscript>
+</body>
+</html>

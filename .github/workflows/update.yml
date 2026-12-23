@@ -1,0 +1,98 @@
+name: 更新每日情报
+
+on:
+  # 每天早上 6:17（马来西亚时间）自动运行。想改时间，改前两个数字：分 时
+  # 故意不选整点：整点排队的人多，容易延迟
+  schedule:
+    - cron: "17 6 * * *"
+      timezone: "Asia/Kuala_Lumpur"
+  # 允许在 Actions 页面手动运行
+  workflow_dispatch:
+  # 你改了代码并推送后，也会自动更新网站
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "README.md"]
+
+# 同一时间只跑一个，后来的排队
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: 抓取新闻
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # 提交 digest.json 需要
+      pages: read # 检查 Pages 开关需要
+    outputs:
+      pages_ready: ${{ steps.pages.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 抓取并生成 digest.json
+        run: python scripts/fetch_digest.py
+
+      - name: 提交新数据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/digest.json
+          if git diff --cached --quiet; then
+            echo "数据没有变化，不用提交"
+            exit 0
+          fi
+          git commit -m "更新每日情报 $(TZ=Asia/Kuala_Lumpur date +%F)"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: 检查 Pages 开关
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null || true)
+          if [ "$mode" = "workflow" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=还差一步::新闻已经抓好，但网站还没上线。请到 Settings → Pages，把 Source 选成 GitHub Actions，再回来重新运行一次。"
+          fi
+
+      - name: 整理要上线的文件
+        if: steps.pages.outputs.ready == 'true'
+        run: |
+          mkdir _site
+          cp -r index.html assets data _site/
+
+      - name: 上传网站文件
+        if: steps.pages.outputs.ready == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  # 机器人提交的数据不会触发 GitHub Pages 自动更新，所以在这里直接部署
+  deploy:
+    name: 发布网站
+    needs: update
+    if: needs.update.outputs.pages_ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
