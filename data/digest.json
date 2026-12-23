@@ -1,12 +1,528 @@
 {
-  "date": null,
-  "generated_at": null,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:01:57+08:00",
   "categories": [
-    { "id": "ai", "name": "AI 与开发" },
-    { "id": "indie", "name": "独立游戏 & Godot" },
-    { "id": "hardware", "name": "硬件数码" },
-    { "id": "fun", "name": "有趣冷知识" }
+    {
+      "id": "ai",
+      "name": "AI 与开发"
+    },
+    {
+      "id": "indie",
+      "name": "独立游戏 & Godot"
+    },
+    {
+      "id": "hardware",
+      "name": "硬件数码"
+    },
+    {
+      "id": "fun",
+      "name": "有趣冷知识"
+    }
   ],
-  "items": [],
-  "sources": []
+  "items": [
+    {
+      "id": "1f2a872a86ba",
+      "category": "ai",
+      "source": "Hacker News",
+      "title": "Cloudflare的“负责任的人工智能”页面不再宣称他们不会使用您的数据来训练大语言模型（LLM）",
+      "title_original": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "12月8日，该页面写道：> 我们的与众不同之处在于，我们自己不训练大型语言模型（LLM），因此客户永远不必担心他们的数据被用于训练LLM。到12月15日（archive.org的下一个快照），这句话已被删除。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "published_at": "2026-12-23T00:28:03+00:00",
+      "points": 279
+    },
+    {
+      "id": "b6d49d352ad9",
+      "category": "indie",
+      "source": "GameFromScratch",
+      "title": "JasperEngine 实操",
+      "title_original": "JasperEngine Hands-On",
+      "summary": "GameFromScratch.com。JasperEngine 实践。JasperEngine 是一款令人惊叹的完整开源游戏引擎，具有类似 Unity 的开发者体验，但使用 C++ 和 Lua 进行游戏玩法脚本编写。",
+      "url": "https://gamefromscratch.com/jasperengine-hands-on/",
+      "published_at": "2026-12-22T16:05:50+00:00",
+      "points": 0
+    },
+    {
+      "id": "ac4fdcf069ac",
+      "category": "hardware",
+      "source": "超能网",
+      "title": "SteamOS 3.10.2更新：支持NVIDIA显卡，RTX 4060已能正常使用",
+      "title_original": null,
+      "summary": "Valve最近发布了SteamOS的最新预览版本：SteamOS 3.10.2，更新日志末尾列出了两项NVIDIA显卡改动：进行了稳定性和性能整体优化，以及在图灵及更新的架构上添加了对网格着色器的支持。",
+      "url": "https://www.expreview.com/118294.html",
+      "published_at": "2026-12-23T02:06:39+00:00",
+      "points": 0
+    },
+    {
+      "id": "53219799b96b",
+      "category": "fun",
+      "source": "ScienceDaily",
+      "title": "科学家发现一种奇异的蠕虫，它会删除自身61%的DNA",
+      "title_original": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "summary": "科学家们发现了一种非凡的蠕虫，它在早期发育过程中有条不紊地删除了约61%的DNA，同时仅在两个细胞中保留了其完整基因组。了解这一神秘的生物过程，有望为强大的新型基因组编辑技术铺平道路。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "published_at": "2026-12-21T13:00:53+00:00",
+      "points": 0
+    },
+    {
+      "id": "5ac4b853eee3",
+      "category": "ai",
+      "source": "Hacker News",
+      "title": "Mistral Discovery：由科学家掌控的前沿人工智能",
+      "title_original": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Mistral Discovery 是我们新成立的科学研究团队。与物理学、化学和数学领域的科学家共同构建的开放模型、数据集和工具。",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published_at": "2026-12-22T15:58:09+00:00",
+      "points": 1391
+    },
+    {
+      "id": "f95acbeb99ec",
+      "category": "indie",
+      "source": "Rock Paper Shotgun",
+      "title": "《Ryn: And the Thread of Life》是一款披着PS2平台游戏外衣的类银河战士恶魔城游戏，一旦一些未竟事项得到解决，它很可能会成为这两者的完美结合。",
+      "title_original": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+      "summary": "我很少对什么东西情有独钟，但其中之一绝对是当一款游戏让我想起我童年时玩的PS2游戏，那种Chappie风格的游戏。今天的这一款是《Ryn: And the Thread of Life》，它表面上看起来像是《王国之心》、《杰克与达斯特》和《狡猾的浣熊》的融合，但……",
+      "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+      "published_at": "2026-12-22T22:51:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "2d58f69f68de",
+      "category": "hardware",
+      "source": "超能网",
+      "title": "三星和英特尔带来AI驱动的vRAN：基于至强6打造，进入商用阶段",
+      "title_original": null,
+      "summary": "三星与英特尔宣布，基于Xeon 6 SoC的AI驱动虚拟无线接入网（vRAN）已具备商用条件。该方案将AI加速与RAN加速集成在同一颗芯片上，运营商无需部署独立AI硬件即可在现有vRAN服务器上同时运行网络业务与模型推理、训练。",
+      "url": "https://www.expreview.com/118313.html",
+      "published_at": "2026-12-23T03:08:28+00:00",
+      "points": 0
+    },
+    {
+      "id": "5b236d599932",
+      "category": "fun",
+      "source": "ScienceDaily",
+      "title": "斯坦福大学科学家发现一种令人惊叹的海鲜，可能逆转衰老迹象",
+      "title_original": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "summary": "在海鞘中发现的天然化合物可以改善记忆力、减轻脑部炎症，并刺激老年小鼠的毛发像年轻时那样生长。研究结果表明，苯丙氨酸可能有助于逆转与年龄相关的认知能力下降，并促进大脑再生。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "published_at": "2026-12-22T15:37:12+00:00",
+      "points": 0
+    },
+    {
+      "id": "e90cc7a92e91",
+      "category": "ai",
+      "source": "Hacker News",
+      "title": "Apple Silicon M1-M6 上的 Linux",
+      "title_original": "Linux on Apple Silicon M1-M6",
+      "summary": "探索 Linux 下载和 Apple Silicon Mac 的设备支持。Windows 支持即将推出。",
+      "url": "https://aurorasilicon.org/",
+      "published_at": "2026-12-22T13:38:26+00:00",
+      "points": 801
+    },
+    {
+      "id": "4c7a8d9656a0",
+      "category": "indie",
+      "source": "机核",
+      "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
+      "title_original": null,
+      "summary": "游戏公司 GungHo Online Entertainment 今日宣布，《智龙迷城》系列最新作、Steam 平台桌面常驻型放置类防御游戏《TASK BAR & DRAGONS》已于2026年12月23日（周三）开启抢先体验。本作基本游玩免费，另有游戏内付费。",
+      "url": "https://www.gcores.com/articles/223884",
+      "published_at": "2026-12-23T03:25:36+00:00",
+      "points": 0
+    },
+    {
+      "id": "f541ff756f19",
+      "category": "hardware",
+      "source": "IT之家",
+      "title": "铭凡预告原子侠 G1 Pro-392 游戏迷你主机，基于 \"Strix Halo\" 平台",
+      "title_original": null,
+      "summary": "MINISFORUM（铭凡）的 CES 2027 专题页不仅提到了基于英特尔和 AMD 下代处理器的迷你主机，还包含一款基于现有硬件但此前未曾官宣的产品，即 AtomMan（原子侠）G1 Pro-392。AtomMan G1 Pro-392 主要面向游戏玩家，采用立式机身设计，前方集成灯带。",
+      "url": "https://www.ithome.com/1/046/048.htm",
+      "published_at": "2026-12-23T01:27:57+00:00",
+      "points": 0
+    },
+    {
+      "id": "92a15eaca05a",
+      "category": "fun",
+      "source": "ScienceDaily",
+      "title": "科学家发现了蜜蜂所需的缺失营养素，使蜂群数量最多增加了15倍",
+      "title_original": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "summary": "研究人员发现，补充缺失的花粉营养物质使蜜蜂群落能够将发育到蛹期的幼蜂数量增加多达15倍。最近对一种相关饲料进行的田间试验使冬季蜂群损失减少近一半，这表明改善蜜蜂营养具有显著潜力。",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "published_at": "2026-12-21T08:45:11+00:00",
+      "points": 0
+    },
+    {
+      "id": "ca51326d986c",
+      "category": "ai",
+      "source": "Hacker News",
+      "title": "克林特·伊斯特伍德去世，享年96岁",
+      "title_original": "Clint Eastwood Dead at 96",
+      "summary": "这个来源没有提供摘要。它在 Hacker News 上有 378 分、96 条评论。",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "published_at": "2026-12-23T01:42:43+00:00",
+      "points": 378
+    },
+    {
+      "id": "847f565b6ae8",
+      "category": "indie",
+      "source": "机核",
+      "title": "《超时空战士2》独立版正式公布",
+      "title_original": null,
+      "summary": "《超时空战士2》独立版正式公布，将于2027年第一季度在 Steam 发售。本作是一款快节奏横版射击游戏，包含主线战役、联机对战、合作，以及社区长期积累的自定义地图都可以玩。",
+      "url": "https://www.gcores.com/articles/223867",
+      "published_at": "2026-12-23T00:40:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "b5c7255dc342",
+      "category": "hardware",
+      "source": "IT之家",
+      "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+      "title_original": null,
+      "summary": "佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来其首款 AI SSD 产品 M350A。这一固态硬盘“旨在帮助用户在本地 PC 上运行更大型的 AI 模型”，应具备将存储在 DRAM 层的 LLM 推理数据卸载到 NAND 层的能力。",
+      "url": "https://www.ithome.com/1/046/088.htm",
+      "published_at": "2026-12-23T02:42:29+00:00",
+      "points": 0
+    },
+    {
+      "id": "aecabffd7398",
+      "category": "fun",
+      "source": "Atlas Obscura",
+      "title": "韩国晋州市义岩（正义之岩）",
+      "title_original": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+      "summary": "传说，朝鲜艺妓论介为了报仇雪恨、彰显爱国情怀，带着日本将领毛利吉成从这块岩石上跳下，双双溺亡。日本在1592-1593年入侵朝鲜。",
+      "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+      "published_at": "2026-12-22T21:00:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "332cafaf1a82",
+      "category": "ai",
+      "source": "开源中国",
+      "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
+      "title_original": null,
+      "summary": "43,000 和 5,300。前者是 2026 年 10 月 Anthropic 最常用的内部 agent 平台上同时运行的 agent 数量，后者是同期员工人数。",
+      "url": "https://www.oschina.net/news/504484/scaling-agents-at-anthropic",
+      "published_at": "2026-12-23T03:58:10+00:00",
+      "points": 0
+    },
+    {
+      "id": "fdfe29b56e0e",
+      "category": "indie",
+      "source": "GameFromScratch",
+      "title": "GameMaker裁员",
+      "title_original": "Layoffs At GameMaker",
+      "summary": "GameFromScratch.com。GameMaker裁员。GameMaker是一款广受欢迎的独立游戏引擎，自20世纪90年代末以来，它以各种形式存在！最近宣布的商业模式变更计划让GameMaker可供商业用途免费使用。",
+      "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
+      "published_at": "2026-12-19T15:42:04+00:00",
+      "points": 0
+    },
+    {
+      "id": "308959cef350",
+      "category": "hardware",
+      "source": "Lowyat.NET",
+      "title": "三星正式发布Exynos 2700芯片组",
+      "title_original": "Samsung Exynos 2700 Chipset Officially Announced",
+      "summary": "三星正式发布了下一代Exynos 2700 SoC。该品牌今年早些时候确认该芯片组正在开发中，不久后便进入了大规模量产阶段。",
+      "url": "https://www.lowyat.net/2026/412141/samsung-exynos-2700-chipset-officially-announced/",
+      "published_at": "2026-12-23T04:40:34+00:00",
+      "points": 0
+    },
+    {
+      "id": "dcea84c0cc3c",
+      "category": "fun",
+      "source": "Smithsonian",
+      "title": "埃及考古学家发掘出一条有3200年历史的墓道和三具与拉美西斯二世皇室有关的石棺",
+      "title_original": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+      "summary": "在萨卡拉发现的墓葬属于第十九王朝法老的一位妻子及其儿子卡埃姆瓦塞特王子。卡埃姆瓦塞特王子因修复古老皇家遗迹的工作而被认为是世界上第一位埃及古物学家。",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+      "published_at": "2026-12-22T20:55:36+00:00",
+      "points": 0
+    },
+    {
+      "id": "f341093bb255",
+      "category": "ai",
+      "source": "开源中国",
+      "title": "AI 编程工具 OpenCode 扔掉 Electron，启动速度最多快 100 倍",
+      "title_original": null,
+      "summary": "40MB 内存，90MB 显存。这是 OpenCode 2.6.0 在 Windows 任务管理器里的数字——启动时没有 Chromium，没有任何一个进程是浏览器内核。",
+      "url": "https://www.oschina.net/news/504482/opencode-goodbye-electron",
+      "published_at": "2026-12-23T03:12:47+00:00",
+      "points": 0
+    },
+    {
+      "id": "b64d256cd960",
+      "category": "indie",
+      "source": "Rock Paper Shotgun",
+      "title": "在任务出错后，你必须从充满魔法、令人兴奋的Roguelike游戏Dez Mil（10,000）中逃离一处火势越来越大的森林。",
+      "title_original": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+      "summary": "我担心的是，我偶尔对某些游戏下定义的态度听起来带有贬损意味，因为我会把它们比作一些可能被普遍认为丑陋、笨拙或其他贬义的东西。问题是，我做不到这一点。",
+      "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+      "published_at": "2026-12-22T17:14:20+00:00",
+      "points": 0
+    },
+    {
+      "id": "11095ed02be5",
+      "category": "hardware",
+      "source": "IT之家",
+      "title": "【IT之家开箱】REDMI Note 18 Pro Max 手机实拍：深沉蓝打底，白渐变赋予灵气",
+      "title_original": null,
+      "summary": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。",
+      "url": "https://www.ithome.com/1/046/053.htm",
+      "published_at": "2026-12-23T01:35:04+00:00",
+      "points": 0
+    },
+    {
+      "id": "c4e67b571520",
+      "category": "fun",
+      "source": "Mental Floss",
+      "title": "100年前的圣诞节是什么样子？",
+      "title_original": "What Was Christmas Like 100 Years Ago?",
+      "summary": "1926年，我们今天所熟悉和喜爱的许多圣诞传统就已经存在，但也有一些关键的差异。",
+      "url": "https://www.mentalfloss.com/holidays/christmas/christmas-100-years-ago",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "d9564597a0cb",
+      "category": "ai",
+      "source": "Simon Willison",
+      "title": "在Datasette中使用OpenTelemetry跟踪来修复缓慢的SQL（Datasette圣诞倒数第22天）",
+      "title_original": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "summary": "在Datasette中使用OpenTelemetry跟踪来修复缓慢的SQL（Datasette圣诞倒数第22天） Alex Garcia今年早些时候为Datasette添加了OpenTelemetry支持。在今天的Datasette Advent视频中，他使用它来跟踪基于700万个航班构建的仪表板中的一个缓慢的SQL查询，然后使用索引对其进行修复。",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "published_at": "2026-12-22T23:58:27+00:00",
+      "points": 0
+    },
+    {
+      "id": "7278fd83fac2",
+      "category": "indie",
+      "source": "GamingOnLinux",
+      "title": "在战术Roguelite游戏《Dog in the Machine》中，逃离反乌托邦的机甲城市",
+      "title_original": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
+      "summary": "Studio Chahut最近对其游戏《Dog in the Machine》进行了升级，使其成为Steam Deck认证游戏，同时还提供了原生Linux和控制器支持。",
+      "url": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine/",
+      "published_at": "2026-12-22T10:11:06+00:00",
+      "points": 0
+    },
+    {
+      "id": "6d8ec17b2983",
+      "category": "hardware",
+      "source": "Lowyat.NET",
+      "title": "爆料人：iPhone 18 将取消雕刻式后玻璃，以削减成本",
+      "title_original": "Leakster: iPhone 18 To Drop Sculpted Rear Glass As Cost-Cutting Measure",
+      "summary": "此前有关iPhone 18的爆料显示，它与iPhone 17的外观基本相似，只是摄像头模块略厚一些。一位爆料人声称，情况可能不止于此。",
+      "url": "https://www.lowyat.net/2026/412130/iphone-18-drop-sculpted-rear-glass-cost/",
+      "published_at": "2026-12-23T03:13:50+00:00",
+      "points": 0
+    },
+    {
+      "id": "85e0ee5a1a28",
+      "category": "fun",
+      "source": "泛科学",
+      "title": "以为只是小感冒，却导致宝宝呼吸暂停而进了重症监护室！没有特效药的RSV有多危险？儿科医生揭示4大送医警讯与预防关键",
+      "title_original": "以為是小感冒卻害寶寶呼吸暫停進加護！無特效藥的RSV有多危險？兒科醫揭4大送醫警訊與預防關鍵",
+      "summary": "-----广告，请继续往下阅读----- 作者／照护线上编辑部。本文转载自Care Online照护线上《RSV一定会住院吗？",
+      "url": "https://pansci.asia/archives/382981",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "113e52f7f09e",
+      "category": "ai",
+      "source": "Simon Willison",
+      "title": "llm-anthropic 0.32",
+      "title_original": null,
+      "summary": "版本：llm-anthropic 0.32。添加了模型claude-opus-5.6和claude-sonnet-5.6 #110。",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "points": 0
+    },
+    {
+      "id": "99f647cc3696",
+      "category": "indie",
+      "source": "游研社",
+      "title": "98%好评的“知识类银河城”，专治玩家思维惯性",
+      "title_original": null,
+      "summary": "近年来，随着《动物井》《Öoo》等游戏的出现，知识类银河城（Metroidbrainia）成为一种新兴的独立游戏类型，并得到核心玩家群体的关注和好评。相较于类银（Mentroidvania），这种游戏明显更强调“brain”，游戏的关键则从学习某一种能力转向掌握某一种知识。",
+      "url": "https://www.yystv.cn/p/14791",
+      "published_at": "2026-12-20T10:10:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "f7a21009eaf8",
+      "category": "hardware",
+      "source": "Tom's Hardware",
+      "title": "在百思买购买华硕V16可节省750美元",
+      "title_original": "Save $750 on the Asus V16 at Best Buy",
+      "summary": "华硕的入门级 V16 游戏笔记本电脑搭载 Nvidia RTX 5050 显卡，现价不到 900 美元",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+      "published_at": "2026-12-22T14:15:00+00:00",
+      "points": 0
+    },
+    {
+      "id": "7215bc30d3c9",
+      "category": "fun",
+      "source": "Mental Floss",
+      "title": "各州最受欢迎的节日宠物名字地图",
+      "title_original": "The Most Popular Holiday Pet Name in Every State, Mapped",
+      "summary": "从“雪球”到“可可”，这些是为宠物起带有节日和圣诞主题名字时最常见的选择。",
+      "url": "https://www.mentalfloss.com/geography/maps/most-popular-holiday-pet-name-every-state",
+      "published_at": "2026-12-22T23:00:02+00:00",
+      "points": 0
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hacker News",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Simon Willison",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "GitHub Changelog",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "OpenAI",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "开源中国",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Solidot",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "阮一峰",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Godot 官方",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "GameFromScratch",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Game Developer",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Alpha Beta Gamer",
+      "ok": false,
+      "error": "超时"
+    },
+    {
+      "name": "Rock Paper Shotgun",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "GamingOnLinux",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "游研社",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "机核",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "IT之家",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "超能网",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "爱范儿",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "少数派",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Tom's Hardware",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Ars Technica",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "SoyaCincau",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Lowyat.NET",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "ScienceDaily",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Atlas Obscura",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Mental Floss",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Smithsonian",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "Futility Closet",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "name": "泛科学",
+      "ok": true,
+      "error": ""
+    }
+  ]
 }
